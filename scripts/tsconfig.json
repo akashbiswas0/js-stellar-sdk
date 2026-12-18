@@ -2,6 +2,7 @@
   "extends": "../tsconfig.base.json",
   "compilerOptions": {
     "noEmit": true,
+    "importHelpers": false,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "lib": ["ES2022"],
