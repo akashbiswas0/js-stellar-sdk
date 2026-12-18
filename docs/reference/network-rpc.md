@@ -1242,13 +1242,13 @@ Resolves to the full on-chain trustline
 **Example**
 
 ```ts
-const accountId = "GBZC6Y2Y7Q3ZQ2Y4QZJ2XZ3Z5YXZ6Z7Z2Y4QZJ2XZ3Z5YXZ6Z7Z2Y4";
+const accountId = "GBZXN7PIRZGNMHGA7MUUUF4GWPY5AYPV6LY4UV2GL6VJGIQRXFDNMADI";
 const asset = new Asset(
- "USDC",
- "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5"
+  "USDC",
+  "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
 );
 server.getTrustline(accountId, asset).then((entry) => {
-  console.log(`{asset.toString()} balance for ${accountId}:", entry.balance().toString());
+  console.log(`${asset.toString()} balance for ${accountId}: ${entry.balance}`);
 });
 ```
 
