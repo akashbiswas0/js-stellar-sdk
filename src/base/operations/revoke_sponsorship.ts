@@ -82,9 +82,9 @@ export function revokeAccountSponsorship(
  * ```ts
  * const op = Operation.revokeTrustlineSponsorship({
  *   account: 'GDGU5OAPHNPU5UCLE5RDJHG7PXZFQYWKCFOEXSXNMR6KRQRI5T6XXCD7',
- *   asset: new StellarBase.LiquidityPoolId(
- *     'USDUSD',
- *     'GDGU5OAPHNPU5UCLE5RDJHG7PXZFQYWKCFOEXSXNMR6KRQRI5T6XXCD7'
+ *   asset: new Asset(
+ *     'USDC',
+ *     'GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5'
  *   )
  * });
  * ```
